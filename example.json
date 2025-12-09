@@ -1,0 +1,21 @@
+{
+"lowercase_function_name": {
+    "name": "FunctionNameNotLowercase",
+    "returnType": "ReturnType/description of return value",
+    "syntax": "SyntaxExample if it exists",
+    "params": [{"paramname": "ParameterName","paramdescription": "ParameterDiscription"}, {"paramname": "ParameterName","paramdescription": "ParameterDiscription"} ],
+    "doc": "Docstring",
+    "url" : "url of documentation",
+    "example":"example if it exists"
+},
+    "accumbrowseclose":{
+        "name": " AccumBrowseClose",
+        "returnType": "0 (zero) if the accumulator browse session exists, otherwise an error code is returned.",
+        "syntax": "AccumBrowseClose(iSession)",
+        "params": [{"paramname": "iSession","paramdescription": "The handle to a browse session previously returned by a AccumBrowseOpen call."}],
+        "doc": "The AccumBrowseClose function terminates an active data browse session and cleans up all resources associated with the session. \n\n This function is a non-blocking function. It does not block the calling Cicode task.",
+        "url": "https://johnwiltshire.com/citect-help/Subsystems/CicodeReferenceCitectHTML/Content/AccumBrowseClose.html",
+        "example":"N/A"
+
+    }
+}
